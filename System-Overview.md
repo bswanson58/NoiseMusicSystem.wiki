@@ -1,0 +1,5 @@
+The Noise Music System is composed of several distinct assemblies to form two Windows applications, an installation system and an iPad application to allow the Windows applications to be remotely controlled.
+
+The main application 'Noise.Desktop' is a Windows desktop application that provides full control of managing and playing audio files from a desktop interface. Audio files stored on local system drives can be added to libraries and combined with local and internet retrieved metadata to enhance the playback experience. The desktop application provides full control of music libraries and playback.
+
+A second application 'Noise.TenFooter' attempts to provide a media center or television remote control experience. Music libraries built and maintained by the desktop application my be browsed and selected for playback
