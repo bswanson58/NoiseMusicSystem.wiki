@@ -1,4 +1,4 @@
-# Noise.Desktop - provides the main Windows desktop application for music perusal and playback.
+# Noise.Desktop# - provides the main Windows desktop application for music perusal and playback.
 
 # Milk Bottle - remember the 70's and fun of watching MilkDrop visualizations in Winamp??? This application attempts to recreate those times.
 
